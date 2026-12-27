@@ -1,0 +1,29 @@
+<!-- Order matters: 1) pause ads, 2) load Google's consent message, 3) load AdSense.
+     Never use 1 without 2: new visitors would get no message and no ads. -->
+<script>
+(function () {
+  window.adsbygoogle = window.adsbygoogle || [];
+  window.adsbygoogle.pauseAdRequests = 1;
+
+  function resume() { window.adsbygoogle.pauseAdRequests = 0; }
+
+  window.googlefc = window.googlefc || {};
+  window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+  window.googlefc.callbackQueue.push({
+    CONSENT_API_READY: function () {
+      if (typeof window.__tcfapi !== 'function') return;
+      window.__tcfapi('addEventListener', 2, function (data, ok) {
+        if (!ok || !data) return;
+        if (data.gdprApplies === false ||
+            data.eventStatus === 'tcloaded' ||
+            data.eventStatus === 'useractioncomplete') resume();
+      });
+    }
+  });
+})();
+</script>
+
+<script async src="https://fundingchoicesmessages.google.com/i/pub-2214560424323267?ers=1"></script>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2214560424323267"
+     crossorigin="anonymous"></script>

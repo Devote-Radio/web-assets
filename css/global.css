@@ -1,0 +1,60 @@
+/* ============================================================
+   04.1 - GLOBAL DESIGN VARIABLES
+   ============================================================ */
+
+/* Primary brand palette */
+:root {
+    --dr-brand-red: #f14902;
+    --dr-brand-red-dark: #c63800;
+    --dr-brand-red-light: #fdeee8;
+    --dr-brand-black: #000000;
+
+    /* Interactive states */
+    --dr-brand-red-hover: var(--dr-brand-red-dark);
+    --dr-brand-red-dark-hover: #a83200;
+    --dr-brand-red-focus: rgba(241, 73, 2, 0.18);
+
+    /* Neutral colours */
+    --dr-dark: #222222;
+    --dr-white: #ffffff;
+    --dr-light-grey: #f2f2f2;
+    --dr-surface-muted: #f7f7f7;
+    --dr-text-muted: #666666;
+    --dr-border: #dddddd;
+    --dr-border-strong: #d6d6d6;
+    --dr-border-subtle: #e5e5e5;
+
+    /* Layout: opt-in values for custom wide pages only */
+    --dr-wide-content-width: 1480px;
+    --dr-wide-content-gutter: 40px;
+
+    /* Typography: opt-in value for custom components */
+    --dr-font-family: Roboto, Arial, sans-serif;
+}
+
+/* ============================================================
+   04.2 - ADVERTISING - BILLBOARD SPACING
+   ============================================================ */
+
+/* Homepage billboard spacing */
+.c-billboard.has-content {
+    margin-top: 20px !important;
+    margin-bottom: 5px !important;
+}
+
+/* Mobile billboard spacing */
+@media screen and (max-width: 767px) {
+    .c-billboard.has-content {
+        margin-top: 12px !important;
+        margin-bottom: 0 !important;
+    }
+}
+
+/* ============================================================
+   04.3 - AIIR DOWNLOAD BUTTON VISIBILITY
+   ============================================================ */
+
+/* Preserve the existing Aiir download-button visibility rule. */
+body > div.c-site-wrapper > main > div.o-wrapper > div.dv-grid > div.dv-grid__item.xl-two-thirds.one-whole > div > ul > li > div > ul.gm-sec-buttons {
+    display: none;
+}

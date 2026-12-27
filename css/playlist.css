@@ -1,0 +1,339 @@
+/* ============================================================
+   04.4 - PLAYLIST SEARCH - COMPONENT STYLES
+   ============================================================ */
+
+/* 01 - Main page heading */
+
+.dr-playlist-page .dv-grid__item:has(> .s-page) > h1.o-headline {
+    position: relative;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--dr-dark);
+    border-left: 0;
+    border-bottom: 2px solid var(--dr-brand-red);
+    padding: 0 0 12px 15px;
+    margin: 0 0 20px;
+}
+
+.dr-playlist-page .dv-grid__item:has(> .s-page) > h1.o-headline::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 4px;
+    width: 5px;
+    height: 1em;
+    background: var(--dr-brand-red);
+}
+
+/* 02 - Search panel introduction */
+
+.dr-playlist-page .s-page > .dr-playlist-intro {
+    background: var(--dr-dark);
+    color: var(--dr-white);
+    padding: 20px 20px 0;
+    margin: 0;
+}
+
+.dr-playlist-page .dr-playlist-intro h2 {
+    color: var(--dr-white);
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0 0 10px;
+}
+
+.dr-playlist-page .dr-playlist-intro p {
+    color: var(--dr-white);
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* 03 - Search form */
+
+.dr-playlist-page .s-page > form {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto;
+    align-items: end;
+    gap: 10px;
+    background: var(--dr-dark);
+    border-bottom: 3px solid var(--dr-brand-red);
+    padding: 20px;
+    margin: 0 0 24px;
+}
+
+.dr-playlist-page .dr-playlist-field {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 6px;
+    margin: 0;
+}
+
+.dr-playlist-page .dr-playlist-field-label {
+    color: var(--dr-white);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* 04 - Date and time dropdowns */
+
+.dr-playlist-page .s-page > form select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: 44px;
+    box-sizing: border-box;
+    background: var(--dr-white);
+    color: var(--dr-dark);
+    border: 1px solid var(--dr-border-strong);
+    border-radius: 3px;
+    font-size: 14px;
+    font-family: inherit;
+    padding: 8px 10px;
+    margin: 0;
+}
+
+.dr-playlist-page .s-page > form select:focus-visible {
+    outline: 2px solid var(--dr-brand-red);
+    outline-offset: 2px;
+}
+
+/* 05 - Search button */
+
+.dr-playlist-page .s-page > form button[type="submit"] {
+    background: var(--dr-brand-red-dark) !important;
+    color: var(--dr-white) !important;
+    border: 0;
+    border-radius: 3px;
+    height: 44px;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 0 24px;
+    margin: 0;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.dr-playlist-page .s-page > form button[type="submit"]:hover,
+.dr-playlist-page .s-page > form button[type="submit"]:focus-visible {
+    background: var(--dr-brand-red-dark-hover) !important;
+}
+
+/* Remove additional native spacing */
+
+.dr-playlist-page .s-page > form + br {
+    display: none;
+}
+
+/* 06 - Playlist results header */
+
+.dr-playlist-page .s-page > h2 {
+    background: var(--dr-dark);
+    color: var(--dr-white);
+    border: 0;
+    border-bottom: 3px solid var(--dr-brand-red);
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.3;
+    padding: 14px 16px;
+    margin: 0 0 20px;
+}
+
+.dr-playlist-page .dr-playlist-result-details {
+    display: block;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--dr-white);
+    margin-top: 5px;
+}
+
+/* 07 - Playlist album artwork grid */
+
+.dr-playlist-page .s-page > .gm-sec {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    align-items: stretch;
+    margin: 0;
+    padding: 0;
+}
+
+.dr-playlist-page .s-page > .gm-sec::before,
+.dr-playlist-page .s-page > .gm-sec::after {
+    display: none !important;
+}
+
+/* 08 - Individual track cards */
+
+.dr-playlist-page .s-page > .gm-sec > li {
+    display: flex !important;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    width: auto !important;
+    min-width: 0;
+    background: var(--dr-white);
+    border: 1px solid var(--dr-border-strong) !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    box-sizing: border-box;
+    list-style: none;
+    overflow: hidden;
+}
+
+.dr-playlist-page .s-page > .gm-sec > li::before,
+.dr-playlist-page .s-page > .gm-sec > li::after {
+    display: none !important;
+}
+
+/* 09 - Square album artwork */
+
+.dr-playlist-page .s-page > .gm-sec > li > .gm-sec-img {
+    display: block;
+    float: none !important;
+    width: 100% !important;
+    max-width: none;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    margin: 0 !important;
+}
+
+/* 10 - Track information */
+
+.dr-playlist-page .gm-sec > li > .gm-sec-text {
+    float: none;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    padding: 12px;
+    overflow-wrap: anywhere;
+}
+
+/* Song title */
+
+.dr-playlist-page .gm-sec-title[data-trackid] {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--dr-dark);
+    margin: 0 0 4px;
+}
+
+/* Artist name */
+
+.dr-playlist-page .gm-sec-title:not([data-trackid]) {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--dr-text-muted);
+    margin: 0;
+}
+
+.dr-playlist-page .gm-sec-title:not([data-trackid]) a {
+    color: var(--dr-text-muted);
+    font-weight: 400;
+    text-decoration: none;
+}
+
+.dr-playlist-page .gm-sec-title:not([data-trackid]) a:hover {
+    color: var(--dr-brand-red-dark);
+    text-decoration: underline;
+}
+
+/* 11 - Track broadcast time */
+
+.dr-playlist-page .gm-sec-meta {
+    margin: 0 0 6px;
+}
+
+.dr-playlist-page .gm-sec-meta > span {
+    display: inline-block;
+    background: var(--dr-dark);
+    color: var(--dr-white);
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.4;
+    padding: 4px 8px;
+    border-radius: 2px;
+}
+
+/* ========================================
+   12 - TABLET RESPONSIVE STYLING
+   ======================================== */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .dr-playlist-page .s-page > .gm-sec {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+/* ========================================
+   13 - MOBILE RESPONSIVE STYLING
+   ======================================== */
+
+@media (max-width: 767px) {
+
+    /* Main heading */
+
+    .dr-playlist-page .dv-grid__item:has(> .s-page) > h1.o-headline {
+        font-size: 24px;
+    }
+
+    /* Search panel */
+
+    .dr-playlist-page .s-page > .dr-playlist-intro {
+        padding: 16px 16px 0;
+    }
+
+    .dr-playlist-page .dr-playlist-intro h2 {
+        font-size: 22px;
+    }
+
+    .dr-playlist-page .s-page > form {
+        grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+        gap: 10px;
+        padding: 16px;
+    }
+
+    .dr-playlist-page .s-page > form button[type="submit"] {
+        grid-column: 1 / -1;
+        width: 100%;
+    }
+
+    /* Results header */
+
+    .dr-playlist-page .s-page > h2 {
+        font-size: 20px;
+        padding: 12px 14px;
+    }
+
+    .dr-playlist-page .dr-playlist-result-details {
+        font-size: 13px;
+    }
+
+    /* Two-column album artwork grid */
+
+    .dr-playlist-page .s-page > .gm-sec {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .dr-playlist-page .gm-sec > li > .gm-sec-text {
+        padding: 10px;
+    }
+
+    .dr-playlist-page .gm-sec-title[data-trackid] {
+        font-size: 15px;
+    }
+
+    .dr-playlist-page .gm-sec-title:not([data-trackid]) {
+        font-size: 13px;
+    }
+
+}

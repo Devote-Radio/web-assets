@@ -1,0 +1,5 @@
+html[data-dr-news-home-loading="1"] .c-page-main .gm-news,
+html[data-dr-news-home-loading="1"] .c-page-main > .o-wrapper > .dv-grid > .dv-grid__item > h1.o-headline,
+html[data-dr-news-home-loading="1"] .c-page-main > .o-wrapper > .dv-grid > .c-sidebar {
+    display:none!important;
+}
