@@ -1,0 +1,18 @@
+{
+  "homepage": {
+    "path": "^$",
+    "css": [
+      "primary-content",
+      "mid-content-ad",
+      "listen-links",
+      "sidebar-headers",
+      "sidebar-panels",
+      "upper-sidebar-ad",
+      "middle-sidebar-ad",
+      "recruitment",
+      "advertise",
+      "studio",
+      "whatsapp"
+    ]
+  }
+}

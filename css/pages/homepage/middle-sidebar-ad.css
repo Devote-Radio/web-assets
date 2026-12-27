@@ -1,0 +1,42 @@
+/* DEVOTE RADIO - HOMEPAGE MIDDLE SIDEBAR AD */
+
+.dr-middle-sidebar-ad {
+    text-align: center;
+    padding: 5px 0;
+}
+
+.dr-middle-sidebar-ad-label {
+    font-size: 10px;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: #888888;
+    margin-bottom: 8px;
+}
+
+.dr-middle-sidebar-ad-unit {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: 250px;
+    margin: 0 auto;
+}
+
+/* Collapse unfilled advertisements */
+
+.o-content-block:has(
+    .dr-middle-sidebar-ad-unit[data-ad-status="unfilled"]
+) {
+    display: none !important;
+}
+
+/* Desktop only */
+
+@media (max-width: 1023px) {
+
+    .dr-middle-sidebar-ad-unit,
+    .dr-middle-sidebar-ad,
+    .o-content-block:has(.dr-middle-sidebar-ad) {
+        display: none !important;
+    }
+
+}

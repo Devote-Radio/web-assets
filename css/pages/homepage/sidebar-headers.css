@@ -1,0 +1,27 @@
+/* Devote Radio - Homepage Sidebar Headers */
+
+.c-sidebar .tb-weather > .o-headline,
+.c-sidebar .tb-recently-played > .o-headline {
+    background: #232323;
+    color: #ffffff;
+    border: 0;
+    border-bottom: 3px solid #f04b00;
+    padding: 0;
+    margin: 0 0 15px;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.c-sidebar .tb-weather > .o-headline > a,
+.c-sidebar .tb-recently-played > .o-headline > a {
+    display: block;
+    color: #ffffff;
+    padding: 13px 15px;
+    text-decoration: none;
+}
+
+.c-sidebar .tb-weather > .o-headline > a:hover,
+.c-sidebar .tb-recently-played > .o-headline > a:hover {
+    text-decoration: underline;
+}

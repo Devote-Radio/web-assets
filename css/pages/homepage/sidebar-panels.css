@@ -1,0 +1,84 @@
+/* Devote Radio - Sidebar Panel Styling */
+
+.c-sidebar .tb-weather,
+.c-sidebar .tb-recently-played {
+    border: 1px solid #d6d6d6;
+    background: #ffffff;
+    margin-bottom: 24px;
+}
+
+.c-sidebar .tb-weather > .o-headline,
+.c-sidebar .tb-recently-played > .o-headline {
+    margin-bottom: 0;
+}
+
+.c-sidebar .tb-weather > .o-content-block__inner,
+.c-sidebar .tb-recently-played > .o-content-block__inner {
+    padding: 15px;
+}
+
+.c-sidebar .tb-recently-played .gm-sec {
+    margin: 0;
+}
+
+.c-sidebar .tb-recently-played .c-pod {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.c-sidebar .tb-recently-played .c-pod:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+.c-sidebar .tb-recently-played .c-pod__link {
+    flex: 0 0 64px;
+    width: 64px;
+}
+
+.c-sidebar .tb-recently-played .c-pod__img {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    float: none;
+    margin: 0;
+}
+
+.c-sidebar .tb-recently-played .c-pod__content {
+    flex: 1;
+    min-width: 0;
+    width: auto;
+}
+
+.c-sidebar .tb-weather .gm-sec {
+    margin-bottom: 0;
+}
+
+.c-sidebar .tb-weather .tb-weather__item {
+    text-align: center;
+    margin-bottom: 0;
+}
+    /* Social media button hover colours */
+
+/* Facebook */
+.tb-custom-html a[href*="facebook.com/thisisdevote"]:is(:hover, :focus-visible) {
+    background: #0866FF !important;
+    color: #ffffff !important;
+}
+
+/* Instagram */
+.tb-custom-html a[href*="instagram.com/thisisdevote"]:is(:hover, :focus-visible) {
+    background: #C13584 !important;
+    color: #ffffff !important;
+}
+
+/* WhatsApp */
+.tb-custom-html a[href*="wa.me/"]:is(:hover, :focus-visible):not(.dr-whatsapp-button) {
+    background: #25D366 !important;
+    color: #111B21 !important;
+}

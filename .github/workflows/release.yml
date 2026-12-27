@@ -4,7 +4,7 @@ name: Release
 on:
   push:
     branches: [main]
-    paths: ['css/**', 'js/**', 'html/**', 'build.mjs', '.github/workflows/release.yml']
+    paths: ['css/**', 'js/**', 'html/**', 'pages.json', 'build.mjs', '.github/workflows/release.yml']
   workflow_dispatch:
 
 permissions:

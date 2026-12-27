@@ -1,0 +1,28 @@
+/* Devote Radio - Homepage Mid-Content Ad */
+
+.dr-mid-content-ad {
+    max-width: 728px;
+    width: 100%;
+    margin: 24px auto;
+    text-align: center;
+}
+
+.dr-mid-content-ad .dr-ad-label {
+    font-size: 11px;
+    color: #777777;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.dr-mid-content-ad:has(
+    ins[data-ad-status="unfilled"]
+) {
+    display: none;
+}
+
+@media (max-width: 767px) {
+    .dr-mid-content-ad {
+        margin: 20px auto;
+    }
+}

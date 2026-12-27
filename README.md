@@ -37,6 +37,16 @@ If jsDelivr is down, paste `fallback/head-inline.html` into Aiir. It holds every
 | `css/article.css`, `js/article-layout.js`, `js/article-sidebar.js` | News articles |
 | `css/news-home-guard.css`, `js/news-home-guard.js` | `/news/` |
 | `js/sidebar.js` | Pages listed inside it |
+| `css/pages/homepage/` | Homepage only |
+| `pages.json` | Which page loads which files in `css/pages/`, in order |
+
+## Page-specific CSS
+
+Files in `css/pages/NAME/` are joined into `dist/pages/NAME.css`. `site.js` loads that file only on the matching page, at the same version as itself, so there is still only one version number to change in Aiir.
+
+To add a file, put it in the folder and add its name to `css` in `pages.json`. Later files win over earlier ones.
+
+When moving a block out of Aiir, release and go live first, check the page, and only then delete the block from Aiir.
 
 ## Rules
 

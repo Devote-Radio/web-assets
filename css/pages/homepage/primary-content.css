@@ -1,0 +1,635 @@
+/* ========================================
+   DEVOTE RADIO - HOMEPAGE PRIMARY CONTENT
+   Updated: 27 December 2026 - Final editorial card polish
+   ======================================== */
+
+/* 01 - On Air & Up Next */
+
+.tb-schedule > .o-headline {
+    position: relative;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.3;
+    border-left: 0;
+    border-bottom: 2px solid var(--dr-brand-red, #f14902);
+    padding: 0 0 12px 15px;
+    margin-bottom: 20px;
+}
+
+.tb-schedule > .o-headline::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 4px;
+    width: 5px;
+    height: 1em;
+    background: var(--dr-brand-red, #f14902);
+}
+
+.tb-schedule > .o-headline > a:hover {
+    color: var(--dr-brand-red-dark, #c63800);
+}
+
+.tb-schedule .gm-sec {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+.tb-schedule .gm-sec::before,
+.tb-schedule .gm-sec::after {
+    display: none !important;
+}
+
+.tb-schedule .c-pod {
+    border: 1px solid #d6d6d6;
+    background: #ffffff;
+    box-sizing: border-box;
+}
+
+.tb-schedule .gm-sec > .c-pod {
+    position: relative;
+    border: 1px solid #d6d6d6 !important;
+    width: auto !important;
+    min-width: 0;
+    float: none !important;
+    clear: none !important;
+    margin: 0 !important;
+}
+
+.tb-schedule .c-pod:first-child {
+    border-color: var(--dr-brand-red, #f14902);
+}
+
+.tb-schedule .gm-sec > .c-pod:first-child {
+    border-color: var(--dr-brand-red, #f14902) !important;
+}
+
+.tb-schedule .c-pod__img {
+    display: block;
+    width: 100%;
+    margin: 0;
+}
+
+.tb-schedule .c-pod__content {
+    position: relative;
+    padding: 12px;
+}
+
+.tb-schedule .c-pod__title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--dr-dark, #222222);
+}
+
+.tb-schedule .c-pod__description {
+    font-size: 14px;
+    color: #666666;
+}
+
+/* Current programme badge */
+
+.tb-schedule .c-pod:first-child .c-pod__content {
+    overflow: visible;
+}
+
+.tb-schedule .c-pod:first-child .c-pod__content::before {
+    content: "ON AIR NOW";
+    display: table;
+    background: var(--dr-brand-red-dark, #c63800);
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 8px;
+    position: absolute;
+    top: auto;
+    bottom: calc(100% + 8px);
+    left: 8px;
+    margin: 0;
+    z-index: 2;
+}
+
+
+/* 02 - Shared editorial headers */
+
+.tb-news > .o-headline:has(
+    > a:is([href="/news/top-stories/"], [href="/news/local/"],
+           [href="/news/culture/"], [href="/news/politics/"],
+           [href="/news/sport/"]):not(:empty)
+) {
+    background: var(--dr-dark, #222222);
+    border: 0;
+    border-bottom: 3px solid var(--dr-brand-red, #f14902);
+    padding: 0;
+    margin: 0 0 20px;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.tb-news > .o-headline > a:is(
+    [href="/news/top-stories/"], [href="/news/local/"],
+    [href="/news/culture/"], [href="/news/politics/"],
+    [href="/news/sport/"]
+):not(:empty) {
+    display: block;
+    color: #ffffff;
+    padding: 14px 16px;
+}
+
+/* Keep the existing link styling for these four sections. */
+
+.tb-news > .o-headline > a:is(
+    [href="/news/local/"], [href="/news/culture/"],
+    [href="/news/politics/"], [href="/news/sport/"]
+) {
+    text-decoration: none;
+}
+
+.tb-news > .o-headline > a:is(
+    [href="/news/local/"], [href="/news/culture/"],
+    [href="/news/politics/"], [href="/news/sport/"]
+):hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+
+/* 03 - Shared desktop editorial grid */
+
+.tb-news:has(> .o-headline > a:is(
+    [href="/news/top-stories/"], [href="/news/culture/"],
+    [href="/news/sport/"], [href="/news/politics/"]
+):not(:empty)) .gm-sec {
+    display: grid !important;
+    align-items: start;
+    margin: 0;
+    padding: 0;
+}
+
+.tb-news:has(> .o-headline > a:is(
+    [href="/news/top-stories/"], [href="/news/culture/"],
+    [href="/news/sport/"], [href="/news/politics/"]
+):not(:empty)) .gm-sec::before,
+.tb-news:has(> .o-headline > a:is(
+    [href="/news/top-stories/"], [href="/news/culture/"],
+    [href="/news/sport/"], [href="/news/politics/"]
+):not(:empty)) .gm-sec::after {
+    display: none !important;
+}
+
+.tb-news:has(> .o-headline > a:is(
+    [href="/news/top-stories/"], [href="/news/culture/"],
+    [href="/news/sport/"], [href="/news/politics/"]
+):not(:empty)) .gm-sec > .c-pod {
+    width: auto !important;
+    min-width: 0;
+    float: none !important;
+    clear: none !important;
+    margin: 0 !important;
+}
+
+
+/* 04 - Featured editorial: Top Stories, Culture & Sport */
+
+.tb-news:has(> .o-headline > a:is(
+    [href="/news/top-stories/"], [href="/news/culture/"],
+    [href="/news/sport/"]
+):not(:empty)) .gm-sec {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 20px;
+}
+
+/* Retain the original Top Stories desktop track sizing. */
+
+.tb-news:has(> .o-headline > a[href="/news/top-stories/"]:not(:empty)) .gm-sec {
+    grid-template-columns: 2fr 1fr;
+}
+
+.tb-news:has(> .o-headline > a:is(
+    [href="/news/top-stories/"], [href="/news/culture/"],
+    [href="/news/sport/"]
+):not(:empty)) .gm-sec > .c-pod:first-child {
+    grid-row: span 2;
+}
+
+.tb-news:has(> .o-headline > a:is(
+    [href="/news/top-stories/"], [href="/news/culture/"],
+    [href="/news/sport/"]
+):not(:empty)) .c-pod:first-child .c-pod__title {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--dr-dark, #222222);
+}
+
+.tb-news:has(> .o-headline > a:is(
+    [href="/news/top-stories/"], [href="/news/culture/"],
+    [href="/news/sport/"]
+):not(:empty)) .c-pod:first-child .c-pod__description {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555555;
+    margin-top: 10px;
+}
+
+.tb-news:has(> .o-headline > a:is(
+    [href="/news/top-stories/"], [href="/news/culture/"],
+    [href="/news/sport/"]
+):not(:empty)) .c-pod:not(:first-child) .c-pod__description {
+    display: none;
+}
+
+
+/* 05 - Additional Top Stories headlines */
+
+.tb-news:has(> .o-headline > a[href="/news/top-stories/"]:empty) {
+    border-top: 1px solid #d6d6d6;
+    padding-top: 20px;
+}
+
+
+/* 06 - Politics: compact desktop grid */
+
+.tb-news:has(> .o-headline > a[href="/news/politics/"]) .gm-sec {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.tb-news:has(> .o-headline > a[href="/news/politics/"]) .c-pod__title {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--dr-dark, #222222);
+}
+
+
+/* 07 - Mobile layouts */
+
+@media (max-width: 767px) {
+
+    /* Programme cards */
+
+    .tb-schedule > .o-headline {
+        font-size: 22px;
+    }
+
+    .tb-schedule .c-pod__content {
+        padding: 8px;
+    }
+
+    .tb-schedule .c-pod__title {
+        font-size: 14px;
+    }
+
+    .tb-schedule .c-pod__description {
+        font-size: 12px;
+    }
+
+    .tb-schedule .gm-sec {
+        display: flex !important;
+        gap: 10px;
+        overflow-x: auto;
+        scroll-snap-type: x proximity;
+        padding-bottom: 10px;
+    }
+
+    .tb-schedule .gm-sec > .c-pod {
+        flex: 0 0 30%;
+        scroll-snap-align: start;
+    }
+
+    /* Editorial headers: Top Stories retains its original 24px. */
+
+    .tb-news > .o-headline:has(> a:is(
+        [href="/news/local/"], [href="/news/culture/"],
+        [href="/news/politics/"], [href="/news/sport/"]
+    ):not(:empty)) {
+        font-size: 20px;
+    }
+
+    /* Featured editorial: full-width lead, two supporting cards */
+
+    .tb-news:has(> .o-headline > a:is(
+        [href="/news/top-stories/"], [href="/news/culture/"],
+        [href="/news/sport/"]
+    ):not(:empty)) .gm-sec {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .tb-news:has(> .o-headline > a:is(
+        [href="/news/top-stories/"], [href="/news/culture/"],
+        [href="/news/sport/"]
+    ):not(:empty)) .gm-sec > .c-pod:first-child {
+        grid-column: 1 / -1;
+        grid-row: auto;
+    }
+
+    .tb-news:has(> .o-headline > a:is(
+        [href="/news/top-stories/"], [href="/news/culture/"],
+        [href="/news/sport/"]
+    ):not(:empty)) .c-pod:first-child .c-pod__title {
+        font-size: 24px;
+    }
+
+    .tb-news:has(> .o-headline > a:is(
+        [href="/news/top-stories/"], [href="/news/culture/"],
+        [href="/news/sport/"]
+    ):not(:empty)) .c-pod:first-child .c-pod__description {
+        font-size: 15px;
+    }
+
+    /* Swipeable rows: supporting Top Stories, Local News & Politics */
+
+    .tb-news:has(> .o-headline > a[href="/news/top-stories/"]:empty) .gm-sec,
+    .tb-news:has(> .o-headline > a:is(
+        [href="/news/local/"], [href="/news/politics/"]
+    ):not(:empty)) .gm-sec {
+        display: flex !important;
+        flex-wrap: nowrap;
+        gap: 12px;
+        overflow-x: auto;
+        scroll-snap-type: x proximity;
+        margin: 0;
+        padding: 0 0 12px;
+    }
+
+    /* Politics retains the original 10px bottom padding. */
+
+    .tb-news:has(> .o-headline > a[href="/news/politics/"]:not(:empty)) .gm-sec {
+        padding-bottom: 10px;
+    }
+
+    .tb-news:has(> .o-headline > a[href="/news/top-stories/"]:empty) .gm-sec::before,
+    .tb-news:has(> .o-headline > a[href="/news/top-stories/"]:empty) .gm-sec::after,
+    .tb-news:has(> .o-headline > a[href="/news/local/"]) .gm-sec::before,
+    .tb-news:has(> .o-headline > a[href="/news/local/"]) .gm-sec::after {
+        display: none !important;
+    }
+
+    .tb-news:has(> .o-headline > a[href="/news/top-stories/"]:empty) .gm-sec > .c-pod,
+    .tb-news:has(> .o-headline > a:is(
+        [href="/news/local/"], [href="/news/politics/"]
+    ):not(:empty)) .gm-sec > .c-pod {
+        flex: 0 0 44%;
+        width: auto !important;
+        min-width: 0;
+        float: none !important;
+        clear: none !important;
+        margin: 0 !important;
+        scroll-snap-align: start;
+    }
+
+    .tb-news:has(> .o-headline > a[href="/news/top-stories/"]:empty) .c-pod__title,
+    .tb-news:has(> .o-headline > a:is(
+        [href="/news/local/"], [href="/news/politics/"]
+    )) .c-pod__title {
+        font-size: 16px;
+        line-height: 1.4;
+        font-weight: 700;
+    }
+
+}
+
+/* 08 - Shared bordered homepage editorial cards.
+   Preserve the existing editorial grids, image ratios and mobile swiping. */
+.tb-news:has(> .o-headline > a:is(
+    [href="/news/top-stories/"], [href="/news/local/"],
+    [href="/news/culture/"], [href="/news/politics/"], [href="/news/sport/"]
+)) .gm-sec > .c-pod {
+    border: 1px solid var(--dr-border, #dddddd);
+    background: var(--dr-white, #ffffff);
+    box-sizing: border-box;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.tb-news:has(> .o-headline > a:is(
+    [href="/news/top-stories/"], [href="/news/local/"],
+    [href="/news/culture/"], [href="/news/politics/"], [href="/news/sport/"]
+)) .c-pod > a.c-pod__link:has(> img),
+.tb-news:has(> .o-headline > a:is(
+    [href="/news/top-stories/"], [href="/news/local/"],
+    [href="/news/culture/"], [href="/news/politics/"], [href="/news/sport/"]
+)) .c-pod__img {
+    display: block;
+    width: 100%;
+}
+
+.tb-news:has(> .o-headline > a:is(
+    [href="/news/top-stories/"], [href="/news/local/"],
+    [href="/news/culture/"], [href="/news/politics/"], [href="/news/sport/"]
+)) .c-pod__content {
+    padding: 12px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.tb-news:has(> .o-headline > a:is(
+    [href="/news/top-stories/"], [href="/news/local/"],
+    [href="/news/culture/"], [href="/news/politics/"], [href="/news/sport/"]
+)) .c-pod__title {
+    color: var(--dr-dark, #222222);
+}
+
+.tb-news:has(> .o-headline > a:is(
+    [href="/news/top-stories/"], [href="/news/local/"],
+    [href="/news/culture/"], [href="/news/politics/"], [href="/news/sport/"]
+)) .c-pod__content a:hover .c-pod__title {
+    color: var(--dr-brand-red-dark, #c63800);
+}
+
+/* 09 - Sport: one full-width feature, then compact supporting cards.
+   Aiir controls story count: choose four articles for one plus three.
+   Grid gracefully accommodates three or five articles if configured. */
+.tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty)) .gm-sec {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    align-items: stretch;
+}
+
+.tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty)) .gm-sec:has(> .c-pod:nth-child(4)) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty)) .gm-sec:has(> .c-pod:nth-child(5)) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty)) .gm-sec > .c-pod:first-child {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    align-items: center;
+}
+
+/* No image? Let the headline and abstract take the full card width. */
+.tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty)) .gm-sec > .c-pod:first-child:not(:has(> a > img)) {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty)) .c-pod__img {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    height: auto;
+}
+
+.tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty)) .c-pod:first-child .c-pod__content {
+    padding: 16px;
+}
+
+.tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty)) .c-pod:first-child .c-pod__title {
+    font-size: 24px;
+    line-height: 1.3;
+}
+
+.tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty)) .c-pod:first-child .c-pod__description {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-top: 8px;
+}
+
+.tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty)) .c-pod:not(:first-child) .c-pod__title {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+@media (max-width: 1023px) {
+    .tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty)) .gm-sec,
+    .tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty)) .gm-sec:has(> .c-pod:nth-child(4)),
+    .tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty)) .gm-sec:has(> .c-pod:nth-child(5)) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+}
+
+@media (max-width: 767px) {
+    .tb-news:has(> .o-headline > a:is(
+        [href="/news/top-stories/"], [href="/news/local/"],
+        [href="/news/culture/"], [href="/news/politics/"], [href="/news/sport/"]
+    )) .c-pod__content {
+        padding: 10px;
+    }
+
+    .tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty)) .gm-sec > .c-pod:first-child {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty)) .c-pod:first-child .c-pod__content {
+        padding: 12px;
+    }
+
+    .tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty)) .c-pod:first-child .c-pod__title {
+        font-size: 20px;
+    }
+
+    .tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty)) .c-pod:not(:first-child) .c-pod__title {
+        font-size: 15px;
+    }
+}
+
+/* 10 - Final card alignment and image fit (homepage only).
+   All article cards retain their full headlines and existing image ratios. */
+
+.tb-news:has(> .o-headline > a:is(
+    [href="/news/top-stories/"], [href="/news/local/"],
+    [href="/news/culture/"], [href="/news/politics/"], [href="/news/sport/"]
+):not(:empty)) .gm-sec,
+.tb-news:has(> .o-headline > a[href="/news/top-stories/"]:empty) .gm-sec {
+    align-items: stretch;
+}
+
+/* Aiir's default image margin is unnecessary now that content has padding. */
+.tb-news:has(> .o-headline > a:is(
+    [href="/news/top-stories/"], [href="/news/local/"],
+    [href="/news/culture/"], [href="/news/politics/"], [href="/news/sport/"]
+)) .c-pod__img {
+    display: block;
+    width: 100%;
+    margin: 0 !important;
+    object-fit: cover;
+}
+
+/* The original desktop float layouts become equal-height grids,
+   with the same column count and approximate original spacing. */
+@media (min-width: 768px) {
+    .tb-news:has(> .o-headline > a[href="/news/top-stories/"]:empty) .gm-sec,
+    .tb-news:has(> .o-headline > a[href="/news/local/"]:not(:empty)) .gm-sec {
+        display: grid !important;
+        gap: 20px 3%;
+        padding: 0 0 20px;
+    }
+
+    .tb-news:has(> .o-headline > a[href="/news/top-stories/"]:empty) .gm-sec {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .tb-news:has(> .o-headline > a[href="/news/local/"]:not(:empty)) .gm-sec {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .tb-news:has(> .o-headline > a[href="/news/top-stories/"]:empty) .gm-sec::before,
+    .tb-news:has(> .o-headline > a[href="/news/top-stories/"]:empty) .gm-sec::after,
+    .tb-news:has(> .o-headline > a[href="/news/local/"]:not(:empty)) .gm-sec::before,
+    .tb-news:has(> .o-headline > a[href="/news/local/"]:not(:empty)) .gm-sec::after {
+        display: none !important;
+    }
+
+    .tb-news:has(> .o-headline > a[href="/news/top-stories/"]:empty) .gm-sec > .c-pod,
+    .tb-news:has(> .o-headline > a[href="/news/local/"]:not(:empty)) .gm-sec > .c-pod {
+        width: auto !important;
+        min-width: 0;
+        float: none !important;
+        clear: none !important;
+        margin: 0 !important;
+    }
+
+    /* The Sport lead image fills its column even when text wraps.
+       A ratio spacer defines the natural image height; a taller headline
+       or abstract can expand the card without leaving a white strip. */
+    .tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty))
+    .gm-sec > .c-pod:first-child > a.c-pod__link:has(> img) {
+        position: relative;
+        align-self: stretch;
+        display: block;
+        min-width: 0;
+        overflow: hidden;
+    }
+
+    .tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty))
+    .gm-sec > .c-pod:first-child > a.c-pod__link:has(> img)::before {
+        content: "";
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        pointer-events: none;
+    }
+
+    .tb-news:has(> .o-headline > a[href="/news/sport/"]:not(:empty))
+    .gm-sec > .c-pod:first-child > a.c-pod__link > img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        max-width: none;
+        max-height: none;
+        aspect-ratio: auto;
+        object-fit: cover;
+    }
+}
+
+/* Mobile preserves the existing swipeable rows and stacked Sport lead.
+   Stretch cards along the row without setting fixed heights or clipping text. */
+@media (max-width: 767px) {
+    .tb-news:has(> .o-headline > a[href="/news/top-stories/"]:empty) .gm-sec,
+    .tb-news:has(> .o-headline > a:is(
+        [href="/news/local/"], [href="/news/politics/"]
+    ):not(:empty)) .gm-sec {
+        align-items: stretch;
+    }
+}

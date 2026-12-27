@@ -1,0 +1,69 @@
+/* DEVOTE RADIO - ADVERTISE SIDEBAR PANEL */
+
+.dr-advertise-panel {
+    background: #232323;
+    color: #ffffff;
+    border-bottom: 3px solid #F14902;
+    overflow: hidden;
+}
+
+.dr-advertise-panel img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.dr-advertise-content {
+    padding: 20px;
+}
+
+.dr-advertise-label {
+    color: #F14902;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+.dr-advertise-title {
+    color: #ffffff;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 12px;
+}
+
+.dr-advertise-content p {
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 18px;
+}
+
+.dr-advertise-button {
+    display: block;
+    background: #bf3900;
+    color: #ffffff !important;
+    text-align: center;
+    text-decoration: none !important;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 13px 15px;
+    border-radius: 3px;
+    transition: background 0.2s ease;
+}
+
+.dr-advertise-button:hover {
+    background: #a83200;
+}
+
+/* Hide on mobile */
+
+@media (max-width: 767px) {
+    .dr-advertise-panel,
+    .o-content-block:has(.dr-advertise-panel) {
+        display: none !important;
+    }
+}

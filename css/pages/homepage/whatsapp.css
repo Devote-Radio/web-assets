@@ -1,0 +1,76 @@
+/* DEVOTE RADIO - WHATSAPP SIDEBAR */
+
+.dr-whatsapp-panel {
+    background: #232323;
+    border-bottom: 3px solid #25D366;
+    color: #ffffff;
+    padding: 20px;
+}
+
+.dr-whatsapp-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 16px;
+}
+
+.dr-whatsapp-logo {
+    width: 60px;
+    height: 60px;
+    flex: 0 0 60px;
+    background: #25D366;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dr-whatsapp-logo svg {
+    display: block;
+    width: 39px;
+    height: 39px;
+    color: #ffffff;
+}
+
+.dr-whatsapp-title {
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #ffffff;
+    margin: 0;
+}
+
+.dr-whatsapp-panel p {
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 18px;
+}
+
+.dr-whatsapp-button {
+    display: block;
+    background: #25D366;
+    color: #111B21 !important;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 14px 12px;
+    border-radius: 3px;
+    text-decoration: none !important;
+    transition: background 0.2s ease;
+}
+
+.dr-whatsapp-button:hover {
+    background: #20BD5A;
+}
+
+/* Desktop only */
+
+@media (max-width: 767px) {
+
+    .dr-whatsapp-panel,
+    .o-content-block:has(.dr-whatsapp-panel) {
+        display: none !important;
+    }
+
+}
