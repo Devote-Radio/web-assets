@@ -8,7 +8,7 @@ const url = (p) => new URL(p, import.meta.url);
 const read = (p) => readFileSync(url(p), 'utf8').trim();
 
 // Order matters in both lists.
-const CSS = ['global', 'sidebar', 'playlist', 'article', 'news-home-guard'];
+const CSS = ['global', 'sidebar', 'playlist', 'article', 'news-home-guard', 'listen-panel', 'secondary-recruitment'];
 const JS = ['playlist', 'sidebar', 'article-layout', 'article-sidebar', 'news-home-guard'];
 
 // Page-specific CSS. "path" is a regular expression, tested against the page

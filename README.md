@@ -37,7 +37,10 @@ If jsDelivr is down, paste `fallback/head-inline.html` into Aiir. It holds every
 | `css/article.css`, `js/article-layout.js`, `js/article-sidebar.js` | News articles |
 | `css/news-home-guard.css`, `js/news-home-guard.js` | `/news/` |
 | `js/sidebar.js` | Pages listed inside it |
+| `css/listen-panel.css` | "Listen to Devote" panel, homepage and secondary pages |
+| `css/secondary-recruitment.css` | "Join Our Team" panel on secondary pages |
 | `css/pages/homepage/` | Homepage only |
+| `aiir-blocks/` | Copy of the HTML that stays in Aiir's custom blocks. Not loaded by the site |
 | `pages.json` | Which page loads which files in `css/pages/`, in order |
 
 ## Page-specific CSS

@@ -1,3 +1,5 @@
+/* "Listen to Devote" sidebar panel: homepage and secondary pages */
+
 .dr-side, .dr-side * { box-sizing:border-box; }
 .dr-side { width:100%; max-width:100%; border:1px solid #d9d9d9; font:inherit; color:#222; background:#fff; margin:0 0 24px; }
 .dr-side .dr-side-top { background:#232323; color:#fff; padding:18px 15px; border-bottom:3px solid #f04b00; }
@@ -14,3 +16,23 @@
 .dr-side .dr-side-social { margin-top:15px; padding-top:15px; border-top:1px solid #ddd; }
 .dr-side .dr-side-social-links { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(74px,100%),1fr)); gap:6px; }
 .dr-side .dr-side-social-links a { font-size:12px; }
+
+/* Social media button hover colours */
+
+/* Facebook */
+.tb-custom-html a[href*="facebook.com/thisisdevote"]:is(:hover, :focus-visible) {
+    background: #0866FF !important;
+    color: #ffffff !important;
+}
+
+/* Instagram */
+.tb-custom-html a[href*="instagram.com/thisisdevote"]:is(:hover, :focus-visible) {
+    background: #C13584 !important;
+    color: #ffffff !important;
+}
+
+/* WhatsApp */
+.tb-custom-html a[href*="wa.me/"]:is(:hover, :focus-visible):not(.dr-whatsapp-button) {
+    background: #25D366 !important;
+    color: #111B21 !important;
+}

@@ -63,22 +63,3 @@
     text-align: center;
     margin-bottom: 0;
 }
-    /* Social media button hover colours */
-
-/* Facebook */
-.tb-custom-html a[href*="facebook.com/thisisdevote"]:is(:hover, :focus-visible) {
-    background: #0866FF !important;
-    color: #ffffff !important;
-}
-
-/* Instagram */
-.tb-custom-html a[href*="instagram.com/thisisdevote"]:is(:hover, :focus-visible) {
-    background: #C13584 !important;
-    color: #ffffff !important;
-}
-
-/* WhatsApp */
-.tb-custom-html a[href*="wa.me/"]:is(:hover, :focus-visible):not(.dr-whatsapp-button) {
-    background: #25D366 !important;
-    color: #111B21 !important;
-}
