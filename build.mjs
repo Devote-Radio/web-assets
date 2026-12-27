@@ -12,6 +12,8 @@ const CSS = ['global', 'sidebar', 'playlist', 'article', 'news-home-guard'];
 const JS = ['playlist', 'sidebar', 'article-layout', 'article-sidebar', 'news-home-guard'];
 
 const config = JSON.parse(read('config.json'));
+// GitHub Actions supplies the repo name itself.
+if (process.env.GITHUB_REPOSITORY) config.repo = process.env.GITHUB_REPOSITORY;
 if (!/^[\w.-]+\/[\w.-]+$/.test(config.repo) || config.repo.startsWith('YOUR-')) {
   throw new Error('Set "repo" in config.json to your GitHub path first, such as my-org/my-repo');
 }
