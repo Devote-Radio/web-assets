@@ -1,0 +1,26 @@
+name: Release
+
+# Runs when source files change on main, or by hand from the Actions tab.
+on:
+  push:
+    branches: [main]
+    paths: ['css/**', 'js/**', 'html/**', 'build.mjs', '.github/workflows/release.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Build, tag and push
+        run: bash release.sh
