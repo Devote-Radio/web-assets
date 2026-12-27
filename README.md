@@ -4,22 +4,26 @@ Styles and scripts for devote.radio. Aiir holds a short head block that loads `d
 
 ## First-time setup
 
-1. Create a **public** GitHub repo and set its name as `repo` in `config.json`.
-2. Run `node build.mjs` (needs Node, nothing to install).
-3. Commit everything, including `dist/`, then tag and push. The build prints the commands.
-4. Open both jsDelivr links it prints. Each should show code, not an error.
-5. Paste `dist/head.html` over the whole Head HTML box in Aiir.
+1. Push this folder to the `main` branch of a **public** GitHub repo.
+2. In the repo's **Actions** tab, wait for the Release run to finish and open it.
+3. Its summary shows two jsDelivr links. Check that both show code, not an error.
+4. Paste the block from the summary over the whole Head HTML box in Aiir.
 
 ## Making a change
 
-1. Edit the file in `css/` or `js/`.
-2. Run `node build.mjs v1.0.1`, using the next version number.
-3. Commit, tag and push, then check both links open.
-4. In Aiir, change the version number in **both** lines, or paste the new `dist/head.html`.
+1. Edit a file in `css/` or `js/` and push it to `main` (editing on github.com works too).
+2. GitHub builds it, raises the version and tags it. The run summary shows the new version.
+3. Check both links open, then change the version number in **both** lines in Aiir.
+
+Nothing changes on the live site until step 3. If you change `html/`, paste the whole block instead.
+
+Do not edit `dist/` or `config.json` by hand: each release overwrites them.
 
 Never move or reuse a tag: jsDelivr may keep serving the old file.
 
 To roll back, change the version numbers in Aiir to the previous one.
+
+To build on your own computer instead, set `repo` in `config.json` and run `node build.mjs`.
 
 If jsDelivr is down, paste `fallback/head-inline.html` into Aiir. It holds everything inline as of v1.0.0, so it does not include later changes.
 
